@@ -4,16 +4,16 @@ import "github.com/charmbracelet/lipgloss"
 
 // btop-ish palette: dim borders, bright accents only on status glyphs.
 var (
-	colBorder = lipgloss.Color("240") // dim grey
-	colTitle  = lipgloss.Color("255") // bright white for box titles
-	colDim    = lipgloss.Color("244") // body grey
-	colMuted  = lipgloss.Color("241") // even dimmer for "x ago" etc.
+	colBorder = lipgloss.Color("8") // bright black (theme dim)
+	colTitle  = lipgloss.Color("")  // terminal default foreground
+	colDim    = lipgloss.Color("8") // bright black
+	colMuted  = lipgloss.Color("8") // bright black
+	colGhost  = lipgloss.Color("8") // bright black
 
-	colOK    = lipgloss.Color("84")  // soft green
-	colWarn  = lipgloss.Color("221") // amber
-	colErr   = lipgloss.Color("203") // coral red
-	colInfo  = lipgloss.Color("75")  // cyan-blue for running/active
-	colGhost = lipgloss.Color("239") // for "..." and cancelled
+	colOK   = lipgloss.Color("2") // theme green
+	colWarn = lipgloss.Color("3") // theme yellow
+	colErr  = lipgloss.Color("1") // theme red
+	colInfo = lipgloss.Color("6") // theme cyan
 )
 
 // boxStyle: rounded border, title baked into the top edge.
